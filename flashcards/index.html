@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Korean Flashcards</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">My Korean Flashcards</p>
+          <p id="counter" class="counter"></p>
+          <p id="exportStatus" class="export-status" role="status" aria-live="polite"></p>
+        </div>
+        <button id="export" class="export-button" type="button">export</button>
+      </header>
+
+      <nav class="tabs" aria-label="Flashcard mode">
+        <button id="studyTab" type="button" aria-pressed="true">New Words</button>
+        <button id="knownTab" type="button" aria-pressed="false">Known Words</button>
+        <button id="unknownTab" type="button" aria-pressed="false">Unknown Words</button>
+        <button id="masteredTab" type="button" aria-pressed="false">Mastered</button>
+      </nav>
+
+      <section class="deck-controls" aria-label="Deck controls">
+        <p id="directionStatus" class="direction-status" aria-live="polite"></p>
+        <a class="material-link" href="../materials/">Study Pack</a>
+        <button id="shuffle" class="shuffle-button" type="button" title="Shuffle this deck">
+          Shuffle
+        </button>
+      </section>
+
+      <section id="card" class="card" role="button" tabindex="0" aria-live="polite"></section>
+
+      <section class="actions" aria-label="Answer">
+        <button id="know" type="button">I know this</button>
+        <button id="unknown" type="button">I don't know this</button>
+      </section>
+    </main>
+    <script src="data/app_data.js?v=2026-07-31.2"></script>
+    <script src="config.js?v=2026-07-31.2"></script>
+    <script src="app.js?v=2026-07-31.2"></script>
+  </body>
+</html>

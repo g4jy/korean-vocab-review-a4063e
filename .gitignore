@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+tools/
+google_apps_script/
+flashcards/data/apps_script_endpoint_state.json

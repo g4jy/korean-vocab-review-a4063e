@@ -1,0 +1,219 @@
+:root {
+  --bg: #f7f8f4;
+  --surface: #ffffff;
+  --ink: #17211d;
+  --muted: #65736c;
+  --line: #d9e2dc;
+  --accent: #287762;
+  --accent-dark: #195847;
+  --danger: #bd5148;
+  --soft: #edf4f0;
+  font-family: Inter, "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 850;
+}
+
+.shell {
+  width: min(620px, 100%);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 18px;
+  display: grid;
+  grid-template-rows: auto auto auto minmax(340px, 1fr) auto;
+  gap: 12px;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+
+.counter {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.export-status {
+  min-height: 16px;
+  margin: 4px 0 0;
+  color: var(--accent-dark);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.export-button {
+  min-height: 28px;
+  padding: 0 9px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.export-button:hover { background: var(--soft); color: var(--ink); }
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #eaf1ed;
+}
+
+.tabs button {
+  min-height: 40px;
+  background: transparent;
+  color: var(--muted);
+}
+
+.tabs button[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 4px 12px rgba(23, 33, 29, 0.08);
+}
+
+.deck-controls {
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.material-link {
+  color: var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 2px solid var(--accent);
+  white-space: nowrap;
+}
+
+.direction-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.shuffle-button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--accent-dark);
+  font-size: 13px;
+}
+
+.shuffle-button:hover {
+  border-color: var(--accent);
+  background: var(--soft);
+}
+
+.shuffle-button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.card {
+  min-height: 340px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: 0 18px 46px rgba(23, 33, 29, 0.09);
+  padding: 24px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  outline: none;
+}
+
+.card:focus-visible {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(40, 119, 98, 0.16), 0 18px 46px rgba(23, 33, 29, 0.09);
+}
+
+.front {
+  font-size: 48px;
+  line-height: 1.15;
+  font-weight: 950;
+  word-break: keep-all;
+}
+
+.back {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.45;
+  font-weight: 760;
+}
+
+.hint {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.empty {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+
+.actions button {
+  min-height: 50px;
+  padding: 0 14px;
+  color: #ffffff;
+}
+
+#know { background: var(--accent); }
+#know:hover { background: var(--accent-dark); }
+#unknown { background: var(--danger); }
+#unknown:hover { background: #9f4039; }
+
+@media (max-width: 520px) {
+  .shell { padding: 12px; grid-template-rows: auto auto auto minmax(300px, 1fr) auto; }
+  .tabs { grid-template-columns: repeat(2, 1fr); }
+  .tabs button { font-size: 13px; }
+  .card { min-height: 300px; padding: 18px; }
+  .front { font-size: 36px; }
+  .actions { grid-template-columns: 1fr; }
+}

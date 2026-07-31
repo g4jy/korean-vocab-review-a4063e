@@ -1,0 +1,27 @@
+:root { color-scheme: light; font-family: Inter, Pretendard, system-ui, sans-serif; color: #17201b; background: #f4f7f5; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+a { color: inherit; }
+.study-header { min-height: 320px; padding: 28px max(24px, calc((100vw - 960px) / 2)); background: #173f35; color: white; display: grid; align-content: space-between; }
+.study-header > a { justify-self: start; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.6); }
+.study-header h1 { margin: 6px 0; font-size: clamp(2.25rem, 8vw, 4.5rem); letter-spacing: 0; line-height: 1; }
+.eyebrow, .label { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0; color: #d7ff76; }
+main { width: min(960px, calc(100% - 32px)); margin: 0 auto 72px; }
+.section-tabs { position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; background: rgba(244,247,245,.96); }
+.section-tabs a { padding: 10px 12px; border: 1px solid #bdc9c2; background: white; text-decoration: none; white-space: nowrap; border-radius: 6px; font-weight: 700; }
+section { padding: 52px 0 20px; border-bottom: 1px solid #cdd7d1; }
+h2 { margin: 4px 0 24px; font-size: 2rem; letter-spacing: 0; }
+h3 { margin-top: 36px; letter-spacing: 0; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 12px; text-align: left; border-bottom: 1px solid #dbe2de; vertical-align: top; }
+th { background: #e8efe9; }
+.pattern-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.pattern-grid article { border-left: 4px solid #e4d654; padding: 14px 16px; background: white; }
+ol { padding-left: 1.5rem; }
+li { margin: .6rem 0; }
+li span { color: #65736c; }
+.instruction { padding: 12px 14px; border-left: 4px solid #d23a42; background: #fff; font-weight: 700; }
+.reading-text { padding: 24px; background: white; border: 1px solid #dbe2de; }
+.reading-text p { margin: 0 0 .55rem; }
+@media (max-width: 700px) { .pattern-grid { grid-template-columns: 1fr; } .study-header { min-height: 270px; } th, td { min-width: 120px; } }
